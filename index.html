@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Smart Payment Speaker</title>
+  <style>
+    :root { --bg: #0D1117; --surface: #161B22; --card: #1C2128; --border: #30363D; --green: #39D353; --text: #E6EDF3; --muted: #8B949E; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: var(--bg); color: var(--text); line-height: 1.6; padding: 24px 16px; }
+    .container { max-width: 760px; margin: 0 auto; }
+    header { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 28px 24px; margin-bottom: 20px; text-align: center; }
+    h1 { font-size: 1.75rem; margin-bottom: 6px; }
+    .badge { display: inline-block; background: rgba(57, 211, 83, 0.15); color: var(--green); border: 1px solid rgba(57, 211, 83, 0.35); padding: 3px 10px; border-radius: 999px; font-size: 0.8rem; font-weight: 600; margin-top: 8px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px; margin-bottom: 20px; }
+    a.card { display: block; background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 18px; text-decoration: none; color: var(--text); transition: border-color 0.15s; }
+    a.card:hover { border-color: var(--green); }
+    a.card h2 { font-size: 1.05rem; margin-bottom: 6px; color: var(--green); }
+    a.card p { font-size: 0.9rem; color: var(--muted); }
+    footer { text-align: center; color: var(--muted); font-size: 0.85rem; margin-top: 28px; }
+    footer a { color: var(--green); text-decoration: none; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>🔊 Smart Payment Speaker</h1>
+      <p style="color: var(--muted);">Instant, ad-free voice announcements for incoming Nepal digital payments</p>
+      <span class="badge">Ad-Free · 100% Local Processing</span>
+    </header>
+
+    <div class="grid">
+      <a class="card" href="about.html">
+        <h2>About Us</h2>
+        <p>Learn how Smart Payment Speaker works and which Nepal wallets &amp; banks are supported.</p>
+      </a>
+      <a class="card" href="privacy.html">
+        <h2>Privacy Policy</h2>
+        <p>Zero data collection, zero ad tracking, and 100% on-device notification processing.</p>
+      </a>
+      <a class="card" href="terms.html">
+        <h2>Terms &amp; Disclaimer</h2>
+        <p>Usage terms, independence notice, and transaction verification guidelines.</p>
+      </a>
+      <a class="card" href="copyright.html">
+        <h2>Copyright &amp; Attribution</h2>
+        <p>Ownership, trademark notices, and DMCA / attribution contact details.</p>
+      </a>
+    </div>
+
+    <footer>
+      Need help? <a href="https://wa.me/9779762122348">WhatsApp Support (+977 9762122348)</a>
+    </footer>
+  </div>
+</body>
+</html>
+
